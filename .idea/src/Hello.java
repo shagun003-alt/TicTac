@@ -8,9 +8,7 @@ public class Hello {
             printBoard();
         }
 
-        /**
-         * Initializes the 3x3 board by filling each cell with '-'
-         */
+        
         static void initializeBoard() {
             for (int row = 0; row < 3; row++) {
                 for (int col = 0; col < 3; col++) {
@@ -19,9 +17,7 @@ public class Hello {
             }
         }
 
-        /**
-         * Prints the Tic-Tac-Toe board in a grid format
-         */
+       
         static void printBoard() {
             System.out.println("-------------");
             for (int row = 0; row < 3; row++) {
